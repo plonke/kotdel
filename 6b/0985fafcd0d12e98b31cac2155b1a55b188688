@@ -1,0 +1,21 @@
+src/TaskList.vue
+  s_a3bbfbbd0a605d::t_3749730d7a8cd0 2,4-6,9-39,44-52,54,59-73
+src/tasks.store.ts
+  s_a3bbfbbd0a605d::t_aed16021404da9 36,39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6b0985fafcd0d12e98b31cac2155b1a55b188688",
+  "prompts": {},
+  "sessions": {
+    "s_a3bbfbbd0a605d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab94-c5e3-7c50-9be3-fdb70255ec50",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "plonke <26324490+plonke@users.noreply.github.com>"
+    }
+  }
+}
