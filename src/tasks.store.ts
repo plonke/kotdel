@@ -33,10 +33,10 @@ export const useTasksStore = defineStore('tasks', () => {
     notify({ message: result.ok ? 'Исполнитель изменён' : 'Не удалось передать задачу' })
   }
 
-  async function assignTask(id: number, catId: number) {
+  async function assignTask(id: number, catId: number, { silent = false } = {}) {
     const result = changeAssignee(id, catId)
     if (result.ok) updateTask(result.task)
-    notifyAssignment(result)
+    if (!silent) notifyAssignment(result)
     return result
   }
 
