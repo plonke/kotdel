@@ -1,0 +1,59 @@
+.gitignore
+  s_a3bbfbbd0a605d::t_6d36c68f402b26 1-9
+README.md
+  s_a3bbfbbd0a605d::t_2f4509866523df 1-23
+index.html
+  s_a3bbfbbd0a605d::t_5688ba383dcefe 1-14
+package-lock.json
+  s_a3bbfbbd0a605d::t_6e741a77e73f23 1-1400
+package.json
+  s_a3bbfbbd0a605d::t_da2cf58cd8ead3 1-26
+public/cat.svg
+  s_a3bbfbbd0a605d::t_3f4a5b36490d43 1-5
+src/App.vue
+  s_a3bbfbbd0a605d::t_f621a19ca9074e 1-37
+src/TaskList.vue
+  s_a3bbfbbd0a605d::t_1d7b692c9eb77d 1-14
+src/TaskRow.vue
+  s_a3bbfbbd0a605d::t_cc813dd1a5ae34 1-43
+src/TeamMember.vue
+  s_a3bbfbbd0a605d::t_60f55bea6b7b11 1-36
+src/actions/AssignToAuthor.vue
+  s_a3bbfbbd0a605d::t_270db29f976d25 1-14
+src/actions/DrawLots.vue
+  s_a3bbfbbd0a605d::t_af84c7dd3217ae 1-17
+src/actions/RestoreAssignee.vue
+  s_a3bbfbbd0a605d::t_4cdb5e88cd63a0 1-14
+src/actions/TakeTask.vue
+  s_a3bbfbbd0a605d::t_c463cef2870cc2 1-12
+src/main.ts
+  s_a3bbfbbd0a605d::t_bfcb6812ac2002 1-6
+src/notify.ts
+  s_a3bbfbbd0a605d::t_56e15e03509ef2 1-16
+src/styles.css
+  s_a3bbfbbd0a605d::t_e4bfd825f20bcc 1-64
+src/tasks.store.ts
+  s_a3bbfbbd0a605d::t_a1c0245455a9f0 1-44
+src/tasks.ts
+  s_a3bbfbbd0a605d::t_40dca72fa02d10 1-25
+tsconfig.json
+  s_a3bbfbbd0a605d::t_e09acceb878310 1-25
+vite.config.ts
+  s_a3bbfbbd0a605d::t_49261aaffcdcf2 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2654543281fef5603c18035fdf8658750175b536",
+  "prompts": {},
+  "sessions": {
+    "s_a3bbfbbd0a605d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab94-c5e3-7c50-9be3-fdb70255ec50",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "plonke <26324490+plonke@users.noreply.github.com>"
+    }
+  }
+}
