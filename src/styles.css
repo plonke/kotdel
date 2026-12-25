@@ -1,0 +1,64 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #faf9f7; color: #292638; font: 1rem/1.45 system-ui, sans-serif; }
+button, select { font: inherit; color: inherit; cursor: pointer; border: 0; border-radius: .65rem; }
+button { padding: .5rem .85rem; background: #f0eef6; font-weight: 550; }
+button:hover, select:hover { background: #e7e2f6; }
+button:focus-visible, select:focus-visible { outline: .18rem solid #6444cd; }
+header, main { width: min(60rem, 92%); margin: auto; }
+header, header strong, .team, .row, .line, .title, .actions, .toast {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+}
+header { padding: 1.3rem 0; border-bottom: 1px solid #e6e3df; }
+header strong { margin-right: auto; font-size: 1.4rem; letter-spacing: -.05em; gap: .4rem; }
+header button, .profile, .hint, .member span { color: #615e6e; font-size: .9rem; }
+.link, .more { background: transparent; }
+.profile { padding: .4rem .8rem; background: #edeaf9; border-radius: 2rem; }
+main { padding: 2rem 0 7rem; }
+h1 { margin: 0; letter-spacing: -.04em; font-size: clamp(1.7rem, 4vw, 2.2rem); }
+.hint { margin: .25rem 0 1.3rem; }
+.team { display: grid; grid-template-columns: repeat(4, 1fr); margin-bottom: 1.5rem; }
+.member { position: relative; overflow: hidden; padding: 1.4rem 1rem; border-radius: 1rem; }
+.member > * { pointer-events: none; }
+.member strong { display: block; font-size: 1.1rem; }
+.member svg { position: absolute; width: 44%; right: 3%; bottom: -.2rem; }
+.hovered { outline: .2rem dashed #6444cd; }
+.list { border: 1px solid #e4e1dd; border-radius: 1rem; background: white; }
+.row { padding: .9rem 1.2rem; }
+.row + .row { border-top: 1px solid #eeeae7; }
+.task, .title { flex: 1; min-width: 0; }
+.title { font-weight: 520; cursor: grab; }
+.number, .grip { color: #746f7d; font-size: .85rem; font-weight: 450; }
+.grip { font-size: 1.3rem; }
+select { padding: .45rem .7rem; border: 1px solid #e1dee6; background: #faf9fc; font-size: .9rem; }
+.more { color: #625e75; letter-spacing: .1em; }
+.actions { flex-wrap: wrap; gap: .4rem; margin-top: .65rem; }
+.actions button { font-size: .82rem; }
+.toast {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: .75rem 1rem;
+  width: max-content;
+  max-width: 94%;
+  background: #292638;
+  color: white;
+  border-radius: 1rem;
+  box-shadow: 0 .4rem 2rem #29263830;
+}
+.toast button { color: #292638; }
+.toast button:last-child { padding: .2rem; color: white; background: none; font-size: 1.4rem; }
+@media (max-width: 46rem) {
+  header, .row, .line, .team { gap: .5rem; }
+  .team { grid-template-columns: repeat(2, 1fr); }
+  .profile, header button { font-size: .8rem; padding: .4rem; }
+  .member { padding: 1rem .75rem; }
+  .member svg { max-width: 5.5rem; }
+  .row { padding: .8rem; align-items: baseline; }
+  .line { flex-wrap: wrap; }
+  .title { flex-basis: 100%; }
+  .grip { display: none; }
+  .toast { font-size: .85rem; gap: .5rem; }
+}
